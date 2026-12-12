@@ -1,13 +1,13 @@
-# 🚀 Project Name
+# 📚 Study & Task Planner
 
-> **One sentence:** what does it do, and who is it for?
+> **One sentence:** A simple web app for students to organize study topics and track daily tasks by priority.
 
-**Tool:** Streamlit · **Made by:** Your Name (Register No.) · **Event:** Buildathon 2
+**Tool:** Streamlit • **Made by:** Vibha (711726ucs352) • **Event:** Buildathon 2
 
 ## ✨ Features
-- Feature 1
-- Feature 2
-- Feature 3
+- Add study topics or daily tasks with priority levels (High, Medium, Low)
+- Live counter showing total active tasks
+- One-click option to clear all completed tasks
 
 ## ▶️ How to run
 ```powershell
@@ -19,10 +19,12 @@ streamlit run app.py
 ```
 
 ## 📸 Screenshot
-![screenshot](screenshot.png)
+![alt text](screenshot-1.png)
 
-## 🧠 What I learned
-- ...
+## 💡 What I learned
+- How to build interactive web interfaces in Python using Streamlit widgets
+- How `st.session_state` keeps data saved across button clicks and page reruns
 
-## 🔮 What I'd add next
-- ...
+## 🚀 What I'd add next
+- Checkboxes to mark individual tasks as completed
+- Subject categories and due dates for each study topic
